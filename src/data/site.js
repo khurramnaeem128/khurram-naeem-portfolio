@@ -11,7 +11,7 @@ export const site = {
 
   location: "Pakistan",
   photo: "/profile.jpeg",
-  cv: "/cv.pdf",
+  cv: "/resume.pdf",
 
   intro:
     "I build intelligent AI automation systems, integrate LLM-powered solutions, and develop modern full-stack web applications. I use Python, JavaScript, React, Node.js, FastAPI and n8n to turn ideas into practical digital solutions.",
