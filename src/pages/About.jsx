@@ -148,14 +148,6 @@ export default function About() {
               >
                 Work With Me ↗
               </Link>
-
-              <a
-                href={site.cv}
-                download
-                className="rounded-xl border border-[var(--line)] bg-[var(--surface)] px-6 py-3 font-bold text-[var(--ink)] transition-all duration-300 hover:-translate-y-1 hover:border-[var(--accent)] hover:text-[var(--accent)]"
-              >
-                Download CV ↓
-              </a>
             </div>
           </Reveal>
         </div>
